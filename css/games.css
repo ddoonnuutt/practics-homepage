@@ -1,0 +1,58 @@
+/*
+파일 경로: /css/games.css
+역할: 게임 목록 페이지 전용 스타일
+*/
+
+/* 페이지 제목 */
+main .card:first-of-type {
+    text-align: center;
+}
+
+main .card:first-of-type h1 {
+    color: #3d6ea8;
+    margin-bottom: 20px;
+}
+
+main .card:first-of-type p {
+    font-size: 1.05rem;
+}
+
+/* 게임 카드 */
+.game-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.game-card h2 {
+    margin-bottom: 15px;
+    color: #2d5f94;
+}
+
+.game-card p {
+    min-height: 50px;
+}
+
+/* 버튼 */
+.game-card .btn {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+
+    .game-card p {
+        min-height: auto;
+    }
+
+    .game-card .btn {
+        width: 100%;
+    }
+
+}

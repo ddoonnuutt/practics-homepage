@@ -1,0 +1,68 @@
+/*
+파일 경로: /css/home.css
+역할: 메인 페이지 전용 스타일
+*/
+
+/* 환영 카드 */
+main .card:first-of-type {
+    text-align: center;
+}
+
+main .card:first-of-type h1 {
+    color: #6b4f3b;
+    margin-bottom: 20px;
+}
+
+main .card:first-of-type p {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+/* 카드 영역 */
+.card-grid {
+    margin-top: 30px;
+}
+
+/* 게임 카드 */
+.game-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 공부 카드 */
+.study-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.study-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 버튼 */
+.card .btn {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+
+    main .card:first-of-type h1 {
+        font-size: 1.8rem;
+    }
+
+    main .card:first-of-type p {
+        font-size: 1rem;
+    }
+
+    .card .btn {
+        width: 100%;
+    }
+}

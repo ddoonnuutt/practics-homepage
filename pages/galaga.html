@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>갤러그 게임</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+
+<body>
+
+    <!-- 공통 메뉴 -->
+    <header id="site-header"></header>
+
+    <main class="container">
+
+        <section class="card">
+
+            <h1>🚀 갤러그</h1>
+
+            <p>브라우저에서 즐기는 간단한 슈팅 게임입니다.</p>
+
+            <div class="card">
+
+                <canvas
+                    id="gameCanvas"
+                    width="600"
+                    height="700"
+                    style="
+                        display:block;
+                        margin:auto;
+                        border:2px solid #ccc;
+                        background:#000;
+                        max-width:100%;
+                    ">
+                </canvas>
+
+            </div>
+
+            <p style="text-align:center; margin-top:20px;">
+                방향키 ← → 로 이동<br>
+                스페이스바로 발사
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 My Website
+    </footer>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/galaga.js"></script>
+
+</body>
+</html>

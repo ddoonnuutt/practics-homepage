@@ -1,0 +1,273 @@
+/*
+파일 경로: /css/common.css
+역할: 홈페이지 전체 공통 디자인
+*/
+
+/* ===========================
+   기본 설정
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #fffaf2;
+    --card-color: #ffffff;
+    --header-color: #ffe7c2;
+    --game-color: #e6f4ff;
+    --study-color: #e7fff3;
+    --button-color: #ffd86b;
+    --button-hover: #ffc94d;
+    --text-color: #5a4b41;
+    --border-color: #e5d9c9;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --radius: 18px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+    background: var(--bg-color);
+}
+
+/* ===========================
+   공통 레이아웃
+=========================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* ===========================
+   제목
+=========================== */
+
+h1 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* ===========================
+   상단 메뉴
+=========================== */
+
+header {
+    background: var(--header-color);
+    box-shadow: var(--shadow);
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    background: white;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: var(--button-color);
+}
+
+/* ===========================
+   카드
+=========================== */
+
+.card {
+    background: var(--card-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 25px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* ===========================
+   게임 / 공부 카드
+=========================== */
+
+.game-card {
+    background: var(--game-color);
+}
+
+.study-card {
+    background: var(--study-color);
+}
+
+/* ===========================
+   버튼
+=========================== */
+
+button,
+.btn {
+    background: var(--button-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+button:hover,
+.btn:hover {
+    background: var(--button-hover);
+}
+
+button:active,
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* ===========================
+   입력창
+=========================== */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--button-hover);
+}
+
+/* ===========================
+   테이블
+=========================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    text-align: center;
+}
+
+/* ===========================
+   이미지
+=========================== */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===========================
+   푸터
+=========================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* ===========================
+   접근성
+=========================== */
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #ff9b42;
+    outline-offset: 3px;
+}
+
+/* ===========================
+   반응형
+=========================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 220px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    button,
+    .btn {
+        width: 100%;
+    }
+}
